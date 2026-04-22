@@ -76,8 +76,8 @@ manager).
 curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
 
 # Clone and build
-git clone https://github.com/rayiskander2406/Paper3-artifact-arXiv-2604.18717.git
-cd Paper3-artifact-arXiv-2604.18717
+git clone https://github.com/rayiskander2406/Paper3-universal-masking-proofs-arXiv-2604.18717.git
+cd Paper3-universal-masking-proofs-arXiv-2604.18717
 lake build
 ```
 
