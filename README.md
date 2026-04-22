@@ -122,10 +122,6 @@ QanaryUniversal/
   NoOverflow.lean         -- T4, T4a (ML-KEM), T4b (ML-DSA)
   MaskUniformity.lean     -- T5 (ML-KEM instance), T5+ (universal bounds)
   Main.lean               -- Top-level imports and theorem index
-paper/
-  arxiv/v1/               -- Frozen bytes of the arXiv:2604.18717v1 submission
-                             (manuscript.docx + OpenTimestamps proof +
-                             rendered PDF + metadata)
 ```
 
 ## Key Insight
@@ -189,16 +185,13 @@ progression from finite SMT to universal Lean, and a discussion of
 open questions (r-bearing extension, Shannon entropy formalization,
 Boolean masking as a special case).
 
-## arXiv Submission
+## Paper
 
-The frozen bytes uploaded to arXiv:2604.18717v1 on 2026-04-22 are
-preserved under `paper/arxiv/v1/`:
-
-- `manuscript.docx` — exact bytes submitted to arXiv
-- `manuscript.docx.ots` — OpenTimestamps (Bitcoin-anchored) provenance proof
-- `arxiv_rendered.pdf` — PDF as rendered by arXiv
-- `arxiv_metadata.md` — title, abstract, categories, comments field text
-- `CHANGES.md` — version history
+The paper is at [arXiv:2604.18717](https://arxiv.org/abs/2604.18717).
+This repository is the Lean 4 proof artifact and reproducibility scripts
+only; the manuscript itself is not duplicated here. The Zenodo concept
+DOI ([10.5281/zenodo.19689480](https://doi.org/10.5281/zenodo.19689480))
+archives the software across releases.
 
 ## Citation
 

@@ -158,20 +158,17 @@ def main():
         all_pass &= check(f, (HERE / f).exists())
 
     # 6. No unwanted files committed
-    # The rule catches stray editable drafts in the code tree. Archival
-    # frozen bytes under paper/arxiv/*/ are the intentional opposite —
-    # they're the exact submission snapshots we want preserved, so
-    # they're whitelisted.
+    # Lean-public convention: this repo is software/scripts only. The
+    # manuscript lives authoritatively on arXiv (2604.18717) — no
+    # .docx/.tex/.bib/.pdf bytes are tracked here.
     print("\n6. Cleanliness")
     unwanted = [".docx", ".tex", ".bib", ".pdf"]
-    archival_prefix = "paper/arxiv/"
     result = subprocess.run(["git", "ls-files"], cwd=str(HERE),
                            capture_output=True, text=True)
     tracked = result.stdout.strip().split("\n") if result.stdout.strip() else []
     for ext in unwanted:
-        matches = [f for f in tracked
-                   if f.endswith(ext) and not f.startswith(archival_prefix)]
-        all_pass &= check(f"No {ext} files tracked (outside {archival_prefix}*)",
+        matches = [f for f in tracked if f.endswith(ext)]
+        all_pass &= check(f"No {ext} files tracked",
                           len(matches) == 0,
                           ", ".join(matches) if matches else "clean")
 
