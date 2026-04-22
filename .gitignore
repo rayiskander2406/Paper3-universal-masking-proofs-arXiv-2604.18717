@@ -1,0 +1,18 @@
+# Lean build artifacts
+/.lake/
+/build/
+
+# Python bytecode (for reproduce.py)
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Regeneratable / transient build artifacts
+paper/build/reference.docx
+*.verification.log
+
+# NOTE: paper/manuscripts/*/media/ IS tracked (per-version figure binaries).
+# Only ignore media/ if it appears at repo root (build's transient working copy).
+/media/

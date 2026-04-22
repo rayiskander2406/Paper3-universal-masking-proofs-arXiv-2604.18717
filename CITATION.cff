@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Artifact: Universal Lean 4 Proofs for PQC Hardware Masking Verification"
+type: software
+authors:
+  - family-names: Iskander
+    given-names: Ray
+    orcid: "https://orcid.org/0009-0008-7971-4992"
+  - family-names: Kirah
+    given-names: Khaled
+    orcid: "https://orcid.org/0000-0001-5090-2529"
+version: 1.0.0
+date-released: "2026-04-22"
+license: MIT
+repository-code: "https://github.com/rayiskander2406/Paper3-artifact-arXiv-2604.18717"
+url: "https://arxiv.org/abs/2604.18717"
+keywords:
+  - post-quantum cryptography
+  - masking
+  - formal verification
+  - Lean 4
+  - Mathlib
+  - NTT
+  - ML-KEM
+  - ML-DSA
+  - probing model
+  - interactive theorem proving
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Iskander
+      given-names: Ray
+      orcid: "https://orcid.org/0009-0008-7971-4992"
+    - family-names: Kirah
+      given-names: Khaled
+      orcid: "https://orcid.org/0000-0001-5090-2529"
+  title: "From Finite Enumeration to Universal Proof: Ring-Theoretic Foundations for PQC Hardware Masking Verification"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2604.18717"
+      description: "arXiv preprint"

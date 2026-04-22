@@ -1,0 +1,46 @@
+{
+  "title": "Artifact: Universal Lean 4 Proofs for PQC Hardware Masking Verification (arXiv:2604.18717)",
+  "description": "Machine-checked universal proofs for the soundness of arithmetic masking verification in post-quantum cryptographic (PQC) hardware. Lean 4 + Mathlib proof suite covering value-independence, Boolean and arithmetic reparametrization round-trips, bit-vector overflow bounds, and mask-uniformity bias for ML-KEM and ML-DSA. All theorems kernel-verified with zero sorry and zero admit. Companion to arXiv:2604.18717.",
+  "creators": [
+    {
+      "name": "Iskander, Ray",
+      "orcid": "0009-0008-7971-4992"
+    },
+    {
+      "name": "Kirah, Khaled",
+      "orcid": "0000-0001-5090-2529"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "post-quantum cryptography",
+    "masking",
+    "formal verification",
+    "Lean 4",
+    "Mathlib",
+    "NTT",
+    "ML-KEM",
+    "ML-DSA",
+    "probing model",
+    "interactive theorem proving"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "2604.18717",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "2604.15249",
+      "relation": "isSupplementedBy",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "2604.03813",
+      "relation": "isSupplementedBy",
+      "scheme": "arxiv"
+    }
+  ]
+}
